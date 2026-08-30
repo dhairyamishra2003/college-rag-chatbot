@@ -1,0 +1,31 @@
+{
+    "name": "college-rag-chatbot-backend",
+    "version": "1.0.0",
+    "description": "Express backend for the RAG-Based College Chatbot.",
+    "type": "module",
+    "main": "src/server.js",
+    "scripts": {
+        "dev": "nodemon src/server.js",
+        "start": "node src/server.js"
+    },
+    "dependencies": {
+        "@google/generative-ai": "latest",
+        "@langchain/community": "^1.1.29",
+        "@langchain/core": "^1.2.9",
+        "@langchain/google-genai": "^2.3.0",
+        "bcrypt": "latest",
+        "chromadb": "latest",
+        "cors": "latest",
+        "dotenv": "latest",
+        "express": "latest",
+        "jsonwebtoken": "latest",
+        "langchain": "^1.1.5",
+        "mammoth": "^1.12.2",
+        "mongoose": "latest",
+        "multer": "latest",
+        "pdf-parse": "^2.4.5"
+    },
+    "devDependencies": {
+        "nodemon": "latest"
+    }
+}
