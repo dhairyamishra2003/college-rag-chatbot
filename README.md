@@ -1026,3 +1026,6 @@ https://github.com/dhairyamishra2003/college-rag-chatbot
 This project is developed as an academic/project submission to demonstrate
 the practical implementation of a full-stack Retrieval-Augmented Generation
 application.
+
+## Deployment Status
+The application is deployed with a React frontend and Node.js backend.
